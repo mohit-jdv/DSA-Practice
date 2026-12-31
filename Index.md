@@ -5,3 +5,6 @@ All solved problems organized by pattern/category.
 
 ## Arrays & Hashing
 - [Two Sum](./LeetCode/Easy/Two%20Sum) - *Easy*
+
+## Binary Search
+- [Binary Search](./binary-search) - *Easy*
