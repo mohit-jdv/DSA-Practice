@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Binary Search
 - [Binary Search](./binary-search) - *Easy*
+
+## Two Pointers
+- [Valid Palindrome](./valid-palindrome) - *Easy*
