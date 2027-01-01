@@ -14,3 +14,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Two Sum II - Input Array Is Sorted](./two-sum-ii-input-array-is-sorted) - *Medium*
+
+## Sliding Window
+- [Best Time to Buy and Sell Stock](./best-time-to-buy-and-sell-stock) - *Easy*
