@@ -16,4 +16,5 @@ All solved problems organized by pattern/category.
 - [Two Sum II - Input Array Is Sorted](./two-sum-ii-input-array-is-sorted) - *Medium*
 
 ## Sliding Window
+- [Longest Substring Without Repeating Characters](./longest-substring-without-repeating-characters) - *Medium*
 - [Best Time to Buy and Sell Stock](./best-time-to-buy-and-sell-stock) - *Easy*
