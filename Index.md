@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Valid Palindrome](./valid-palindrome) - *Easy*
+
+## Uncategorized
+- [Two Sum II - Input Array Is Sorted](./two-sum-ii-input-array-is-sorted) - *Medium*
