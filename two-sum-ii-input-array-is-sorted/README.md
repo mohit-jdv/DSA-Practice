@@ -7,8 +7,8 @@
 | **Language** | cpp |
 | **Solved On** | January 1, 2027 |
 | **Link** | [View Problem](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
-| **Runtime** | 1 ms |
-| **Memory** | 25.6 MB |
+| **Runtime** | 0 ms |
+| **Memory** | 25.3 MB |
 
 ## Problem Description
 
