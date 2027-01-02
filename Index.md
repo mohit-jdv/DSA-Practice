@@ -18,3 +18,6 @@ All solved problems organized by pattern/category.
 ## Sliding Window
 - [Longest Substring Without Repeating Characters](./longest-substring-without-repeating-characters) - *Medium*
 - [Best Time to Buy and Sell Stock](./best-time-to-buy-and-sell-stock) - *Easy*
+
+## Linked List
+- [Reverse Linked List](./reverse-linked-list) - *Easy*
