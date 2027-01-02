@@ -20,4 +20,5 @@ All solved problems organized by pattern/category.
 - [Best Time to Buy and Sell Stock](./best-time-to-buy-and-sell-stock) - *Easy*
 
 ## Linked List
+- [Reorder List](./reorder-list) - *Medium*
 - [Reverse Linked List](./reverse-linked-list) - *Easy*
